@@ -1,3 +1,11 @@
+/*
+2 1. Link: https://github.com/uLu007/EEE3096S-2025-main
+3
+4 2. Group Number: 76
+5
+6 3. Members: RMPVAN001 NTSULU001
+7 */
+
 /* USER CODE BEGIN Header */
 /**
   ******************************************************************************
